@@ -1,0 +1,11 @@
+{
+  "name": "pharma24",
+  "private": true,
+  "description": "Pharma24 – dorëzim nga farmacitë në Tiranë (MVP)",
+  "scripts": {
+    "install:all": "npm --prefix apps/web install && npm --prefix apps/mobile install",
+    "web": "npm --prefix apps/web run dev",
+    "mobile": "npm --prefix apps/mobile start",
+    "check": "npm --prefix apps/web run lint && npm --prefix apps/web run build && npm --prefix apps/mobile run typecheck"
+  }
+}
